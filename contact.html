@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Portfolio</title>
+    <link rel="stylesheet" href="Accueil.css">
+    <link rel="stylesheet" href="parcours.css">
+    <style>
+        /* Styles spécifiques pour la page Contact */
+        .contact-container {
+            max-width: 800px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            text-align: left;
+        }
+
+        .contact-card {
+            background-color: #111827;
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .contact-card h3 {
+            color: #38bdf8;
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        .contact-info p {
+            color: #e2e8f0;
+            margin: 12px 0;
+            font-size: 0.95rem;
+        }
+
+        .contact-info a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Formulaire */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #94a3b8;
+            margin-bottom: 5px;
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            background-color: #0b0f19;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            border-radius: 6px;
+            color: #f8fafc;
+            font-family: inherit;
+            box-sizing: border-box;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #38bdf8;
+        }
+
+        .btn-submit {
+            background-color: #38bdf8;
+            color: #0b0f19;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.2s;
+        }
+
+        .btn-submit:hover {
+            background-color: #0284c7;
+            color: #ffffff;
+        }
+
+        /* Adaptation mobile */
+        @media (max-width: 768px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Barre de navigation -->
+    <header>
+        <div class="logo">LENNY SERNA</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="compétences.html">Compétences</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="veille_technologique.html">Veille technologique</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenu de la page Contact -->
+    <main class="accueil-container">
+        <h1>Me Contacter</h1>
+        <p>Une question, une opportunité de stage ou d'alternance ? N'hésitez pas à m'écrire.</p>
+
+        <div class="contact-container">
+            
+            <!-- Carte 1 : Coordonnées directes -->
+            <div class="contact-card contact-info">
+                <h3>Mes Coordonnées</h3>
+                <p><strong>Localisation :</strong> Valenciennes / Douai (Hauts-de-France)</p>
+                <p><strong>Formation :</strong> BTS SIO - Option SISR</p>
+                <p><strong>Email :</strong> <a href="mailto:ton.email@exemple.com">lenny.serna2310@gmail.com</a></p>
+                <p><strong>Téléphone :</strong> <a href="#" target="_blank">07 60 31 82 40</a></p>
+                <p style="margin-top: 20px; font-size: 0.85rem; color: #94a3b8;">
+                    Disponible pour échanger autour de projets informatiques, réseaux ou d'une future immersion professionnelle.
+                </p>
+            </div>
+
+            <!-- Carte 2 : Formulaire de message -->
+            <div class="contact-card">
+                <h3>Envoyer un message</h3>
+                <form action="mailto:ton.email@exemple.com" method="post" enctype="text/plain">
+                    <div class="form-group">
+                        <label for="nom">Votre nom / Entreprise</label>
+                        <input type="text" id="nom" name="nom" placeholder="Ex: Jean Dupont" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Votre email</label>
+                        <input type="email" id="email" name="email" placeholder="Ex: contact@entreprise.fr" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Votre message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Bonjour Lenny..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Envoyer</button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
